@@ -1,0 +1,29 @@
+macos/tests/image-metadata.test.mjs
+  s_cf3a3b7ff4b9d5::t_d164d71b12acfb 10
+  s_cf3a3b7ff4b9d5::t_c95df8a4ffb155 108-120
+macos/scripts/check-image-dimensions.mjs
+  s_cf3a3b7ff4b9d5::t_fa0ce2f1ca1742 1-70
+macos/tests/run-tests.sh
+  s_cf3a3b7ff4b9d5::t_71eed41edf2924 51-58,62-76
+  s_cf3a3b7ff4b9d5::t_1179ca6bfd0f34 59-61
+macos/scripts/image-metadata.mjs
+  s_cf3a3b7ff4b9d5::t_7048e78a6c8333 122-126,129-137
+macos/scripts/load-image-theme-macos.sh
+  s_cf3a3b7ff4b9d5::t_fc89c00087c819 81-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "82820d62b2ebc394d4bf22d57355682a1907bf57",
+  "prompts": {},
+  "sessions": {
+    "s_cf3a3b7ff4b9d5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "514bc5bf-0b44-4dee-8f85-219028282073",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "xiaofei <1980028437@qq.com>"
+    }
+  }
+}
